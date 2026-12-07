@@ -1,5 +1,17 @@
 @import url("styles-base-20261020.css");
 
+/* KPUPBETA public dashboard entry point. */
+.kpupbeta-panel{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,1fr);align-items:center;gap:32px;padding:38px;border:1px solid #695331;border-radius:20px;background:radial-gradient(ellipse at 90% 65%,#701e2944,transparent 65%),linear-gradient(120deg,#252016,#101016)}
+.kpupbeta-panel .eyebrow{color:#e7c16c}
+.kpupbeta-panel h2{margin:12px 0 18px;font-size:clamp(30px,4vw,48px);line-height:1.12}
+.kpupbeta-panel h3{margin:24px 0 8px;color:#e7d3a4;font-size:1.15rem}
+.kpupbeta-panel p{max-width:680px}
+.kpupbeta-stage{font-size:1rem;color:#c7bba0;padding:15px 17px;border-left:3px solid #d6ac56;background:#c0962d0c}
+.kpupbeta-stage strong{color:#e7d3a4}
+.kpupbeta-art{display:block;max-width:320px;justify-self:center}
+.kpupbeta-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 16px 25px #0008)}
+@media(max-width:700px){.kpupbeta-panel{grid-template-columns:1fr;padding:25px;gap:24px}.kpupbeta-art{max-width:210px;grid-row:1}.kpupbeta-panel .hero-actions{display:flex;flex-wrap:wrap}}
+
 /* Upcoming release artwork — use real optimized files instead of the old tiny/embedded images. */
 #upcoming-den-releases .den-release-cover{
   position:relative !important;
