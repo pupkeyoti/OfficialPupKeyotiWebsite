@@ -1,16 +1,34 @@
 @import url("styles-base-20261020.css");
 
-/* KPUPBETA public dashboard entry point. */
-.kpupbeta-panel{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,1fr);align-items:center;gap:32px;padding:38px;border:1px solid #695331;border-radius:20px;background:radial-gradient(ellipse at 90% 65%,#701e2944,transparent 65%),linear-gradient(120deg,#252016,#101016)}
-.kpupbeta-panel .eyebrow{color:#e7c16c}
-.kpupbeta-panel h2{margin:12px 0 18px;font-size:clamp(30px,4vw,48px);line-height:1.12}
+/* KPUPBETA discovery and community feature. */
+html{scroll-behavior:smooth}
+#kpupbeta{scroll-margin-top:110px}
+.kpup-teaser{display:flex;align-items:center;gap:24px;margin-top:16px;margin-bottom:38px;padding:24px 30px;border:1px solid #745a31;border-radius:18px;background:linear-gradient(110deg,#2c2015,#14121c 70%);box-shadow:0 15px 45px #0003}
+.kpup-teaser>img{flex:0 0 88px;object-fit:contain;filter:drop-shadow(0 4px 12px #e7b85c33)}
+.kpup-teaser>div{flex:1;min-width:0}
+.kpup-teaser .eyebrow{margin:0 0 6px;color:#e7c16c}
+.kpup-teaser h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;margin:0 0 8px}
+.kpup-teaser p:last-child{margin:0;color:#d1c9bf;font-size:1rem}
+.kpup-teaser>.btn{flex-shrink:0}
+.kpupbeta-panel{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start;gap:40px;padding:38px;border:1px solid #695331;border-radius:24px;background:radial-gradient(ellipse at 95% 10%,#8b302933,transparent 65%),linear-gradient(120deg,#252016,#101016)}
+.kpupbeta-brand{display:flex;align-items:center;gap:14px}
+.kpupbeta-brand img{object-fit:contain;flex:0 0 64px}
+.kpupbeta-panel .eyebrow{color:#e7c16c;margin:0}
+.kpupbeta-panel h2{margin:20px 0 18px;font-size:clamp(2rem,4vw,3rem);line-height:1.12}
 .kpupbeta-panel h3{margin:24px 0 8px;color:#e7d3a4;font-size:1.15rem}
-.kpupbeta-panel p{max-width:680px}
+.kpupbeta-panel p{max-width:680px;line-height:1.7}
+.kpupbeta-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0;padding:18px 0;border-top:1px solid #e7c16c33;border-bottom:1px solid #e7c16c33}
+.kpupbeta-facts strong,.kpupbeta-facts span{display:block}
+.kpupbeta-facts strong{color:#ffe1a3;font-size:1rem}
+.kpupbeta-facts span{color:#c7bba0;font-size:.875rem;line-height:1.5;margin-top:6px}
 .kpupbeta-stage{font-size:1rem;color:#c7bba0;padding:15px 17px;border-left:3px solid #d6ac56;background:#c0962d0c}
 .kpupbeta-stage strong{color:#e7d3a4}
-.kpupbeta-art{display:block;max-width:320px;justify-self:center}
-.kpupbeta-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 16px 25px #0008)}
-@media(max-width:700px){.kpupbeta-panel{grid-template-columns:1fr;padding:25px;gap:24px}.kpupbeta-art{max-width:210px;grid-row:1}.kpupbeta-panel .hero-actions{display:flex;flex-wrap:wrap}}
+.kpupbeta-art{display:block;width:100%;margin:0;overflow:hidden;border-radius:18px;border:1px solid #d6ac5644;background:#131016;position:sticky;top:108px}
+.kpupbeta-art img{display:block;width:100%;height:auto}
+.kpupbeta-art figcaption{padding:15px 18px;color:#e7d3a4;font-size:.9rem;line-height:1.5;border-top:1px solid #d6ac5633}
+@media(max-width:800px){.kpup-teaser{flex-wrap:wrap;padding:22px;gap:18px}.kpup-teaser>img{width:64px;height:64px;flex-basis:64px}.kpup-teaser>.btn{margin-left:82px}.kpupbeta-panel{grid-template-columns:1fr;padding:25px;gap:28px}.kpupbeta-art{position:static;max-width:440px;justify-self:center}.kpupbeta-panel .hero-actions{display:flex;flex-wrap:wrap}}
+@media(max-width:440px){.kpup-teaser>div{flex-basis:calc(100% - 82px)}.kpup-teaser>.btn{margin-left:0;width:100%;text-align:center}.kpupbeta-facts{grid-template-columns:1fr;gap:16px}.kpupbeta-brand{align-items:center}.kpupbeta-brand .eyebrow{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Upcoming release artwork — use real optimized files instead of the old tiny/embedded images. */
 #upcoming-den-releases .den-release-cover{

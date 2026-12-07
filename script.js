@@ -62,7 +62,7 @@ projectStyles.textContent = `
 document.head.appendChild(projectStyles);
 
 // Add Project KPUP to the main navigation.
-if (nav && !nav.querySelector('a[href="#kpup"]')) {
+if (nav && !nav.querySelector('a[href="#kpup"],a[href="#kpupbeta"]')) {
   const link = document.createElement("a");
   link.href = "#kpup";
   link.textContent = "KPUP";
@@ -105,7 +105,7 @@ if (newsSection && !document.getElementById("srl-stage-three")) {
   newsSection.parentNode.insertBefore(stageSection, newsSection);
 }
 
-// Project KPUP — concept-stage ecosystem project.
+// Project KPUP — roadmap alongside the local KPUPBETA prototype.
 const contactSection = document.getElementById("contact");
 if (contactSection && !document.getElementById("kpup")) {
   const kpup = document.createElement("section");
@@ -118,11 +118,11 @@ if (contactSection && !document.getElementById("kpup")) {
           <p class="eyebrow">THE DEN • FUTURE ECOSYSTEM PROJECT</p>
           <h2>PROJECT KPUP<span>One Pack. A Shared Future.</span></h2>
         </div>
-        <div class="kpup-status">CURRENT STAGE: CONCEPT &amp; PLANNING</div>
+        <div class="kpup-status">LOCAL BETA PROTOTYPE · REAL TOKEN PLANNING</div>
       </div>
 
-      <p class="kpup-copy">The Den began with a vision of bringing people together through Fortnite streams, music, creativity, and community. Project KPUP is our next idea: developing The Den’s first crypto token, with meaningful uses across our growing ecosystem.</p>
-      <p class="kpup-copy">We’re starting from the ground up — and inviting our community to help shape what comes next.</p>
+      <p class="kpup-copy">The Den began with a vision of bringing people together through Fortnite streams, music, creativity, and community. Project KPUP is in early development, with a local KPUPBETA test token and a public dashboard now available. The longer-term goal is a community token with meaningful uses across our growing ecosystem.</p>
+      <p class="kpup-copy">The public dashboard explains the prototype, its published treasury snapshot, and beta preparation. The real KPUP token remains in planning; no public token sale is open.</p>
 
       <div class="kpup-actions">
         <a class="btn primary" href="https://discord.gg/9MyRPgbxvB" target="_blank" rel="noreferrer">Follow the Journey ↗</a>
@@ -148,7 +148,7 @@ if (contactSection && !document.getElementById("kpup")) {
           <article class="kpup-step current"><span class="num">01 — CURRENT FOCUS</span><h4>Establish the Foundation</h4><em>Current focus</em><p>Define KPUP’s mission, gather community feedback, identify its first practical use within The Den, and establish project ownership, an initial budget, and the business and legal groundwork.</p><strong>Milestone: A clear project brief and an achievable first use.</strong></article>
           <article class="kpup-step"><span class="num">02 — PLANNED</span><h4>Design the KPUP Economy</h4><em>Planned</em><p>Develop the proposed token supply, distribution, treasury structure, and team allocation. Establish release schedules and explain how tokens would enter circulation.</p><strong>Milestone: A transparent token design available for community review.</strong></article>
           <article class="kpup-step"><span class="num">03 — PLANNED</span><h4>Connect with Investors &amp; Strategic Partners</h4><em>Planned</em><p>Prepare the KPUP pitch, establish funding needs, and begin conversations with potential investors and partners who understand The Den’s vision. Funding priorities include development, legal review, independent security review, and ongoing operations.</p><strong>Milestone: A defined funding plan and potential collaborators.</strong></article>
-          <article class="kpup-step"><span class="num">04 — PLANNED</span><h4>Build the Prototype</h4><em>Planned</em><p>Choose a suitable blockchain and develop a test version of KPUP. Create a dedicated website experience where testers can connect a wallet, view test tokens, and try the first planned benefit.</p><strong>Milestone: A working demonstration on a test network.</strong></article>
+          <article class="kpup-step current"><span class="num">04 — LOCAL PROTOTYPE AVAILABLE</span><h4>Explore KPUPBETA</h4><em>Beta preparation</em><p>A local Ethereum-compatible blockchain holds a 1,000,000 KPUPBETA test supply. The public dashboard offers crypto guides, a treasury snapshot and reward practice. Remote wallet access and shared testing are not open yet.</p><strong>Next milestone: A supported shared testing setup and published testing-round rules.</strong></article>
           <article class="kpup-step"><span class="num">05 — PLANNED</span><h4>Test with The Pack</h4><em>Planned</em><p>Invite a small group of community members to try the experience, share feedback, and help identify improvements. Use the results to refine the product and demonstrate progress to prospective investors.</p><strong>Milestone: A tested experience with major issues resolved.</strong></article>
           <article class="kpup-step"><span class="num">06 — PLANNED</span><h4>Prepare for Launch</h4><em>Planned</em><p>Complete independent security review, establish treasury safeguards, publish official token details, administrative permissions, and participation terms, and confirm payment and verification arrangements before enabling purchases.</p><strong>Milestone: A reviewed launch plan with clear public documentation.</strong></article>
           <article class="kpup-step"><span class="num">07 — FUTURE</span><h4>Introduce KPUP to The Den</h4><em>Future milestone</em><p>Launch in stages with an initial usable benefit, clear onboarding guidance, and community support. Publish the official token contract address and any approved purchase or distribution options.</p><strong>Milestone: KPUP is live and usable within its first Den experience.</strong></article>
@@ -176,7 +176,7 @@ if (contactSection && !document.getElementById("kpup")) {
       </div>
 
       <p class="kpup-signoff">Built with purpose. Shaped by The Pack.</p>
-      <div class="kpup-disclaimer"><strong>Project status notice:</strong> KPUP is currently a concept-stage project. No token sale is open, and no launch date has been announced. Features, funding, and availability depend on research, review, and testing. This roadmap describes our intentions and may change; it does not promise financial returns, token value, or exchange listings.</div>
+      <div class="kpup-disclaimer"><strong>Project status notice:</strong> KPUPBETA is a local test prototype with no financial value. The real KPUP token remains in planning. No token sale is open, and no real-token launch date has been announced. Features, funding, and availability depend on research, review, and testing. This roadmap describes our intentions and may change; it does not promise financial returns, token value, or exchange listings.</div>
     </div>`;
   contactSection.parentNode.insertBefore(kpup, contactSection);
 }

@@ -1,5 +1,13 @@
 window.PUP_KEYOTI_NEWS = [
   {
+    date: "Dec 7, 2026",
+    category: "KPUPBETA",
+    headline: "Explore the KPUPBETA public dashboard",
+    summary: "The Den’s local token prototype now has a public learning dashboard with a published treasury snapshot, beta stages and reward examples. Shared remote testing and real-token rewards are not open yet.",
+    link: "https://kpupbeta-den-dashboard.dgd-studios-8699.chatgpt.site/",
+    linkText: "Explore the dashboard"
+  },
+  {
     date: "Nov 6, 2026",
     category: "Milestone",
     headline: "Pup Keyoti reaches 113+ different countries and territories worldwide",
