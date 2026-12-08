@@ -1,4 +1,5 @@
 window.PUP_KEYOTI_NEWS = [
+  {date:"Dec 8, 2026",category:"KPUPBETA",headline:"Polygon Amoy wallet-beta setup is available",summary:"A MetaMask wallet version of the joke bot is being prepared on Polygon Amoy. Owner deployment and verification must finish before token claims or payments open. The practice bot remains available, and test coins have no financial value.",link:"https://kpupbeta-den-dashboard.dgd-studios-8699.chatgpt.site/#wallet-jokes",linkText:"Check wallet-beta status"},
   {date:"Dec 8, 2026",category:"KPUPBETA",headline:"Meet the Den Joke Bot",summary:"Laugh and learn with crypto, Fortnite and VRChat jokes. Spend 1 practice KPUPBETA credit per new joke, with 5 free starter credits and free practice refills. Browser-only credits have no financial value and do not use wallet tokens.",link:"https://kpupbeta-den-dashboard.dgd-studios-8699.chatgpt.site/#jokes",linkText:"Try the joke bot"},
   {
     date: "Dec 7, 2026",
