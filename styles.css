@@ -67,3 +67,5 @@ html{scroll-behavior:smooth}
 .community-gallery figure img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block;border:0;border-radius:0}
 .community-gallery figcaption{padding:15px 18px;color:#c4c9d8;font-size:.9rem;line-height:1.5}
 @media(max-width:640px){.gallery-grid.community-gallery{grid-template-columns:1fr}.community-gallery .community-gallery-feature{grid-column:auto}}
+
+.kpup-teaser .kpup-teaser-actions{display:flex;flex-direction:column;gap:10px;flex:0 0 auto}.kpup-teaser-actions .btn{text-align:center}@media(max-width:800px){.kpup-teaser-actions{margin-left:82px}}@media(max-width:440px){.kpup-teaser-actions{margin-left:0;width:100%}}
