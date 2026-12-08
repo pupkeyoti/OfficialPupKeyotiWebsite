@@ -57,3 +57,13 @@ html{scroll-behavior:smooth}
   bottom:18px !important;
   z-index:3 !important;
 }
+
+/* Updated personal artwork and community photos: show each full composition. */
+.hero-image img{aspect-ratio:3/4;height:auto;object-fit:contain;display:block}
+.about-image.community-photo{aspect-ratio:auto;max-width:100%;height:auto;object-fit:contain;display:block}
+.gallery-grid.community-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+.community-gallery figure{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#0b0d16}
+.community-gallery .community-gallery-feature{grid-column:1/-1}
+.community-gallery figure img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block;border:0;border-radius:0}
+.community-gallery figcaption{padding:15px 18px;color:#c4c9d8;font-size:.9rem;line-height:1.5}
+@media(max-width:640px){.gallery-grid.community-gallery{grid-template-columns:1fr}.community-gallery .community-gallery-feature{grid-column:auto}}
