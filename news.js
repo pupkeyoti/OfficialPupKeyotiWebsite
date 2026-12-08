@@ -8,10 +8,10 @@ window.PUP_KEYOTI_NEWS = [
     linkText: "Explore the dashboard"
   },
   {
-    date: "Nov 6, 2026",
+    date: "Dec 7, 2026",
     category: "Milestone",
-    headline: "Pup Keyoti reaches 113+ different countries and territories worldwide",
-    summary: "The Den continues expanding globally as Pup Keyoti's music now reaches listeners across 113+ different countries and territories worldwide.",
+    headline: "Pup Keyoti reaches listeners in 68+ countries worldwide",
+    summary: "Pup Keyoti's music reaches listeners in 68+ countries worldwide. Thank you to The Pack for being part of The Den around the world.",
     link: "https://www.pupkeyoti.com/#top",
     linkText: "Official site"
   },
